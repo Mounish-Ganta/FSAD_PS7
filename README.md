@@ -30,7 +30,7 @@ It ensures transparency, structured data handling, and secure management of elec
 
 **Frontend:** HTML, CSS, JavaScript  
 **Backend:** Node.js, Express.js  
-**Database:** (Mention what you used – MongoDB / MySQL)
+**Database:** MongoDB / MySQL
 
 ---
 
